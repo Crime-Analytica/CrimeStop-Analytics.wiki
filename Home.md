@@ -10,5 +10,5 @@ Welcome to the Crimestop Analytics developer wiki! This resource is designed to 
 
 If you intend to contribute to CRA, welcome! You are encouraged to start with [our contributor guide](https://github.com/GarretTomlin/CrimeStop-Analytics/blob/staging/CONTRIBUTING.md), which helps onboard new team members.  You are also invited to join our [Discord](https://discord.gg/QCGtwgnj) server.
 
-Index of notable sections
-[Coding Standard](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable), and the closing of unactionable bugs
+### **Index of notable sections**
+- [Coding Standard](https://github.com/GarretTomlin/CrimeStop-Analytics/wiki/Coding-Standards)
