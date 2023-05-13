@@ -119,12 +119,12 @@ The following coding standards and guidelines are recommended for Flutter develo
 
 # Table of Contents
 
-1. [General Principles](#general-principles)
-2. [Flask Application Structure](#flask-application-structure)
-3. [Security](#security)
-4. [Testing](#testing)
-5. [Performance and Scalability](#performance-and-scalability)
-6. [Documentation](#documentation)
+- [General Principles](#general-principles)
+- [Flask Application Structure](#flask-application-structure)
+- [Security](#security)
+- [Testing](#testing)
+- [Performance and Scalability](#performance-and-scalability)
+- [Documentation](#documentation)
 
 ## General Principles
 
