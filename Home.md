@@ -12,3 +12,4 @@ If you intend to contribute to CRA, welcome! You are encouraged to start with [o
 
 ### **Index of notable sections**
 - [Coding Standard](https://github.com/GarretTomlin/CrimeStop-Analytics/wiki/Coding-Standards)
+- [Architecture](https://github.com/GarretTomlin/CrimeStop-Analytics/wiki/CrimeStop-Analytics-Architecture)
