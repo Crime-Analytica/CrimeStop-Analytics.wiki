@@ -173,7 +173,7 @@ The following coding standards and guidelines are recommended for Flutter develo
 
 
 ## Conclusion
-Following these coding standards and guidelines will contribute to the maintainability, scalability, and overall quality of the CRA project. I will regularly review and refine these standards based on my team's evolving needs and industry best practices.
+Following these coding standards and guidelines will contribute to the maintainability, scalability, and overall quality of the CRA project. I will regularly review and refine these standards based on the CRA team's evolving needs and industry best practices.
 
 **Happy coding!**
 
