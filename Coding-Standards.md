@@ -24,6 +24,7 @@ The following coding standards and guidelines are recommended for Node.js develo
 - Use consistent indentation (preferably 2 or 4 spaces) for improved readability.
 - Write clean and concise code by removing unnecessary whitespace and extra lines.
 - Follow a consistent coding style throughout the project.
+- Eslint will automatically format these changes 
 
 ## Error Handling
 - Handle errors appropriately using try-catch blocks or error callbacks.
@@ -35,7 +36,7 @@ The following coding standards and guidelines are recommended for Node.js develo
 - Comment on public APIs and document their usage when necessary.
 
 ## Modules and Dependencies
-- Use `require` or `import` statements to include external modules and dependencies.
+- Use `import` statements to include external modules and dependencies.
 - Clearly specify module dependencies in the project's `package.json` file.
 - Update and manage dependencies using a package manager like npm or yarn.
 
@@ -60,7 +61,7 @@ The following coding standards and guidelines are recommended for Flutter develo
 - [Performance and Optimization](#performance-and-optimization)
 
 ## Project Structure
-- Organize your project using a modular structure, such as a feature-based or domain-driven design.
+- Organize your project using a modular structure, such as a domain-driven design.
 - Keep related files together within their respective modules or features.
 - Separate concerns and adhere to the Single Responsibility Principle (SRP).
 
@@ -78,7 +79,7 @@ The following coding standards and guidelines are recommended for Flutter develo
 - Minimize code duplication and adhere to the DRY (Don't Repeat Yourself) principle.
 
 ## State Management
-- Utilize a state management solution such as Provider, Riverpod, or MobX to manage and propagate state changes in your application.
+- Utilizing a state management solution Provider, "Riverpod", to manage and propagate state changes in CRA application.
 - Avoid excessive use of global state and prefer localized state management when possible.
 - Keep your state management logic separate from your UI components for better separation of concerns.
 
@@ -88,6 +89,7 @@ The following coding standards and guidelines are recommended for Flutter develo
 - Utilize responsive design techniques to ensure your app adapts well to different screen sizes and orientations.
 - Separate your UI logic from business logic, keeping your UI code clean and readable.
 - Use themes, colors, and typography consistently throughout your app for a cohesive visual experience.
+- Follow the [Figma Design](https://www.figma.com/file/Rhi0lFiDccEj7WiaDU0oRl/CRA-DESIGN?type=design&node-id=0%3A1&t=oIXZ2JmcphM7bhbg-1)
 
 ## Testing
 - Write comprehensive unit tests and widget tests to ensure the correctness of your code.
@@ -104,16 +106,13 @@ The following coding standards and guidelines are recommended for Flutter develo
 - Document your code using inline comments to explain complex or non-obvious sections.
 - Write self-explanatory code and utilize meaningful variable and function names to reduce the need for excessive comments.
 - Document public APIs and include usage examples, parameter descriptions, and return value explanations.
-- Maintain a project-level README file to provide an overview of the project, installation instructions, and usage guidelines.
 
 ## Performance and Optimization
-- Optimize your app's performance by minimizing unnecessary re-renders and widget rebuilds.
+- Optimize CrimeStop-Analytics performance by minimizing unnecessary re-renders and widget rebuilds.
 - Use Flutter's performance profiling tools to identify and resolve performance bottlenecks.
 - Avoid blocking the main UI thread with long-running operations; offload heavy computations to isolate or background processes.
 - Optimize resource usages, such as memory and network requests, to ensure efficient app performance.
-- Consider lazy loading and caching strategies for data retrieval and storage to improve loading times.
-- Regularly analyze and optimize your app's dependencies and remove any unused or outdated packages.
-- Stay updated with the latest Flutter and Dart versions to leverage performance improvements and bug fixes.
+- Implement lazy loading and caching strategies for data retrieval and storage to improve loading times.
 
 #  Python Coding Standards and Guidelines
 
@@ -137,7 +136,7 @@ The following coding standards and guidelines are recommended for Flutter develo
 
 ## Flask Application Structure
 
-- Organize your Flask application using the recommended application structure:
+- Organizing CrimeStop-Analytics using the this application structure:
   - Use a modular design with blueprints to separate concerns and promote code reusability.
   - Separate your application logic into logical components such as routes, views, models, and services.
   - Utilize a separate configuration file for storing environment-specific settings.
@@ -148,12 +147,11 @@ The following coding standards and guidelines are recommended for Flutter develo
 - Implement proper authentication and authorization mechanisms to protect sensitive functionality and data.
 - Sanitize user input to prevent security vulnerabilities such as SQL injection or cross-site scripting (XSS).
 - Use secure session management and token-based authentication where applicable.
-- Protect sensitive information, such as API keys or database credentials, by using environment variables or a secure configuration mechanism.
 
 ## Testing
 
 - Write unit tests and integration tests to verify the functionality of your facial recognition application.
-- Use a testing framework like `pytest` or `unittest` to automate test execution.
+- Use a testing framework  `pytest`  to automate test execution.
 - Mock external dependencies, such as database access or API calls, for isolated and reliable testing.
 - Aim for high code coverage to ensure robustness and catch potential issues.
 
@@ -163,7 +161,6 @@ The following coding standards and guidelines are recommended for Flutter develo
   - Use caching mechanisms to minimize repetitive computations or data retrieval.
   - Optimize database queries and consider using indexes for frequently accessed data.
   - Use asynchronous processing or task queues for long-running or resource-intensive tasks.
-- Monitor your application's performance and resource usage using tools like Flask Debug Toolbar or performance profiling tools.
 
 ## Documentation
 
